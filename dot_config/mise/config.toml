@@ -41,7 +41,7 @@ opentofu = "1.11.5"
 starship = "1.24.2"
 "krew:tree" = "0.6.0"
 uv = "0.11.3"
-"pipx:yt-dlp" = "2026.3.17"
+"pipx:yt-dlp" = "2026.7.4"
 yq = "4.52.5"
 zoxide = "0.9.9"
 
